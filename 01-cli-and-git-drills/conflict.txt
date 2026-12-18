@@ -1,1 +1,2 @@
 My favourite language is Python because it is readable
+My favourite language is JavaScript
